@@ -979,7 +979,7 @@ server <- function(input, output, session) {
       title = "The Promise: 4,000 Units",
       HTML("
         <p><strong>Evidence tiers:</strong> <span class='evidence-badge evidence-reported'>Pledge reported</span> <span class='evidence-badge evidence-official'>2026 package official</span> The four-year pledge is public reporting; the 2026 1,000-unit package is an official mayoral statement.</p>
-        <p><strong>What she said:</strong> Mayor Wilson pledged 4,000 new emergency housing and shelter units in her four-year term (Jan 2026 - Jan 2030). Her March 4, 2026 Neighbor by Neighbor package set a first-year target of 1,000 new shelter and emergency housing units.</p>
+        <p><strong>What she said:</strong> Mayor Wilson pledged 4,000 new emergency housing and shelter units in her four-year term (Jan 2026 - Jan 2030). Her March 4, 2026 Neighbor by Neighbor package set a first-year target of 1,000 new shelter and emergency housing units. Her September 14, 2026 Shelter Action Plan restated that as 960 more beds by the end of 2027 compared with the start of 2026.</p>
         <p><strong>Pace check:</strong> To hit the four-year target, she needs to average 1,000 units per year.</p>
         <p><strong>Our methodology:</strong> We count only units that break ground, are acquired, or become operational after January 6, 2026. Inherited projects, replacements, reported expectations, and proposed sites stay separate until operational evidence exists.</p>
         <p><strong>Sources:</strong></p>

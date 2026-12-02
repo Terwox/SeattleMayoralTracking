@@ -94,6 +94,21 @@ Quarterly permanent housing placements.
 
 ## Update Log
 
+### 2026-12-01
+
+Monthly refresh (catch-up covering Jun 27 - Dec 1, 2026):
+
+- **Wilson-deployed units: 45 -> 135.** Cloverleaf Tiny House Village (South Park, 90 units, LIHI) opened Oct 27, 2026; the Wilson administration executed the site lease May 7, 2026, so it is credited to Wilson. Source: mayor's office release, Oct 27, 2026.
+- **Shelter target restated.** The Sept 14, 2026 Shelter Action Plan calls for 960 more beds by end of 2027 vs the start of 2026 (540 in development + 420 additional), replacing the March "1,000 units in 2026" framing. Methodology text updated.
+- **2027 shelter funding: $37M.** Council passed the 2027 budget Nov 20, 2026, preserving the mayor's $37M shelter expansion (context-only spending category).
+
+Checked, not added:
+- Brighton Village (15), Belmont Village (32) and Bayside Enhanced Shelter opened in 2026, but the city says their processes began before Jan 6, 2026 and bed counts/start dates are not fully sourced; not counted toward Wilson.
+- Interbay (75 Pallet units) and Glassyard Commons (RV + tiny homes) are announced but not confirmed operational.
+- 2026 HIC: KCRHA reports shelter beds fell 5,958 -> 5,269 (2025 -> 2026); the figure does not fit `hic_inventory.csv`'s program-type schema, so it is not added. The comprehensive 2026 PIT report is not yet published.
+- KCRHA restructuring: July 1 City/County reset plan; ~$150M/yr in locally funded contracts moving back to Seattle and King County (Sept 3); CEO resigned Nov 6; interim CEO recommended Nov 23. No 2026/2027 KCRHA budget figure published.
+- No new annual overdose (2026 year not complete), crime or HTH figures found. Vouchers, placements and cost-per-bed were not re-checked this run (web search unavailable). The King County overdose dashboard URL used in `overdose_deaths.csv` now returns 404.
+
 ### 2026-06-27
 
 Methodology and data-framing update:

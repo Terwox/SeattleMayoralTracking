@@ -202,7 +202,9 @@ methodology_content <- function(index_name) {
           <li><strong>Olympic Hills (Lake City):</strong> Opened Feb 2026 — 45 units, 24/7 staffing, LIHI + PDA partnership. First village opened under Wilson administration.</li>
           <li><strong>Raven Village (Ballard):</strong> Operational; 22 units, LIHI + Chief Seattle Club; serves Indigenous community.</li>
           <li><strong>West Seattle:</strong> Combined RV/THV site officially announced Feb 2026 with religious sponsor.</li>
-          <li><strong>Wilson legislation (Mar 4 2026):</strong> Targets 1,000 new shelter units in 2026; raises per-site cap from 100 to 150 (250 per district allowed); references LA model for larger villages; allocates $4.8M.</li>
+          <li><strong>Wilson legislation (Mar 4 2026):</strong> Targeted 1,000 new shelter units in 2026; raises per-site cap from 100 to 150 (250 per district allowed); references LA model for larger villages; allocates $4.8M.</li>
+          <li><strong>Shelter Action Plan (Sept 14 2026):</strong> Restates the target as 960 more beds by end of 2027 compared with the start of 2026 (540 in development + 420 additional); the adopted 2027 budget keeps the mayor's $37M for it.</li>
+          <li><strong>Cloverleaf Village (South Park):</strong> Opened Oct 27 2026; 90 units operated by LIHI; site lease executed May 7 2026.</li>
         </ul>
         <p><strong>Why This Model Works:</strong></p>
         <ul>
@@ -379,8 +381,8 @@ methodology_content <- function(index_name) {
         </ul>
         <p><strong>Wilson's 2026 Targets (Year 1):</strong></p>
         <ul>
-          <li><strong>1,000 units in 2026</strong> per March 'Neighbor by Neighbor' legislation (1/4 of 4-year pledge)</li>
-          <li>Year-1 progress (as of Apr 2026): 45 units (Olympic Hills/Lake City) — first deployment under Wilson</li>
+          <li><strong>1,000 units in 2026</strong> per March 'Neighbor by Neighbor' legislation (1/4 of 4-year pledge); restated Sept 14 2026 as 960 beds by end of 2027</li>
+          <li>Year-1 progress (as of Dec 2026): 135 units counted — Olympic Hills/Lake City (45, Feb 2026) and Cloverleaf/South Park (90, Oct 2026)</li>
           <li>Pipeline includes: West Seattle RV/THV combined site, Raven Village (existing), and 6 villages requested by LIHI</li>
         </ul>
         <p><strong>Our Methodology:</strong> This dashboard tracks Wilson's progress from a baseline of ZERO on Jan 6, 2026. Only units that break ground, are acquired, or open <em>after</em> that date count as Wilson-era additions. Reported or expected units stay separate until operational evidence exists.</p>
